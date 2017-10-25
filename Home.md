@@ -3,7 +3,7 @@
 
 # Description #
 This set of R-code files is used to
-* provide design based status and trend estimates for CHaMP metrics, by watershed and other user-defined subgroups
+* provide design based status and trend estimates for CHaMP metrics, by watershed and (opionally) other subgroups
 * Estimate the components of variance for CHaMP metrics, including measurement noise
 * Generate a set of figures for annual reporting, etc.
 
