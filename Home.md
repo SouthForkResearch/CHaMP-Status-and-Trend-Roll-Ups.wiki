@@ -1,4 +1,4 @@
-# CHaMP Metric Status and Trend Estimation
+ # CHaMP Metric Status and Trend Estimation
 ## a.k.a. "GRTS Rollup" 
 
 # Description #
@@ -107,4 +107,4 @@ This code re-formats the results consistent with the latest format needed for re
 This code performs a variance decomposition to estimates the proportion of variation that can be attributed to year-year variability, watershed-watershed variability, stratum-stratum variability within each watershed, site-site variability within each watershed, and measurement noise.  Estimates are usually made on the natural log of the response metrics (although it need not be the case; users can specify this in the header.csv file, but the specification needs to be consistent with the shape of the residual distributions rather than the preference of the user).  CHaMP_Analysis_Automation.R must be run prior to this code. 
 
 ## BarPlots by Subpopulation.R ##
-This code generates results, as preferred by for the expert panel process, of bar plots by watershed x subpopulation.  The subpopulation is as was specified in header.csv. CHaMP_Analysis_Automation.R and format.GRTS.results.R must be run prior to this code.  
+This code generates results, as preferred by for the expert panel process, of bar plots by watershed x subpopulation.  The subpopulation is as was specified in header.csv. CHaMP_Analysis_Automation.R and format.GRTS.results.R must be run prior to this code. 
